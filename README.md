@@ -21,4 +21,4 @@ The objective is to compare sales performance across the two assigned territorie
 - Git and GitHub
 
 ## Video Walkthrough
-[Watch my 10-minute Capstone 2 presentation walkthrough] (https://youtu.be/sUqTBVTieJE)
+[Watch my 10-minute Capstone 2 presentation walkthrough](https://youtu.be/sUqTBVTieJE)
