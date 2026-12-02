@@ -20,5 +20,5 @@ The objective is to compare sales performance across the two assigned territorie
 - Jupyter Notebook
 - Git and GitHub
 
-## Project Status
-In progress.
+## Video Walkthrough
+[Watch my 10-minute Capstone 2 presentation walkthrough] (https://youtu.be/sUqTBVTieJE)
